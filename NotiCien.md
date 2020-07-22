@@ -1,6 +1,6 @@
 ## DESCRIPCIÓN
 NotiCien es un proyecto de divulgación enfocado en promover la ciencia a partir de noticias científicas en un sitio web.
-SITUACIÓN
+## SITUACIÓN
 Los noticieros convencionales por lo general informan sobre hechos sociales, son pocas las veces que presentan las novedades científicas que evolucionan constantemente, y cuando lo hacen, estas no atañen a la veracidad o falsedad de un enunciado, como consecuencias generan una gran desinformación e ignorancia sobre lo que realmente sucede en la comunidad científica.
 ## INTERESADOS
 Los interesados son principal y mayoritariamente personas que buscan información y noticias confiables del mundo científico.
